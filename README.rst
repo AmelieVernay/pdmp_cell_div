@@ -1,7 +1,7 @@
 Modelling the asymmetric cell growth and fragmentation mechanism with PDMPs
 ===========================================================================
 
-This repository is the official implementation of Chapter 3 `Modelling the asymmetric cell growth and fragmentation mechanism` from my PhD thesis. This repo is a work in progress.
+This repository is the official implementation of Chapter 3 `Modelling the asymmetric cell growth and fragmentation mechanism` from my PhD thesis. This repository is a work in progress.
 
 :Authors:
     Alice Cleynen,
@@ -13,7 +13,7 @@ Illustration of the mechanism
 
 Below is an illustration of the growth-fragmentation mechanism described in Section 3.1 of the manuscript.
 
-.. image:: ./assets/cell_scheme.png
+.. image:: https://github.com/AmelieVernay/pdmp_cell_div/blob/main/assets/cell_scheme.pdf
     :alt: lifecycle
     :align: center
 
