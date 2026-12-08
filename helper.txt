@@ -1,0 +1,22 @@
+----------------------------
+simulate.py
+
+* Trajectory: create one cell trajectory given birth size, alpha, status
+* simulate_tree: simulate one tree with number_of_gen generations of cells --- save cell.json and return data
+----------------------------
+population_parameters.py
+
+* get_alpha: compute population estimates for alpha
+* get_theta: compute population estimates for theta
+----------------------------
+estimate_parameters.py
+
+* least_squares_estimation compute estimates for 'xt0', 'alpha_u', 'alpha_u0', 'alpha_u1', 'theta', 'd' with full or partial strategy
+* naive_estimation: compute 'xt0', 'alpha_u', 'd' with midpoint strategy
+----------------------------
+evaluate_estimation.py
+
+* run_estimation: run estimation on one simulated tree for a given method --- return estimated and true parameters
+* evaluate_estimation: compute MSE on given sigma_range for every method --- return MSE dataframe for each parameter in 'd', 'size_inc', 'alpha', 'theta', 'xt0'
+* multiple_run: run evaluate_estimation n_rep times for given n_rep
+----------------------------
