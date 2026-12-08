@@ -13,9 +13,10 @@ Illustration of the mechanism
 
 Below is an illustration of the growth-fragmentation mechanism described in Section 3.1 of the manuscript.
 
-.. image:: ./assets/cell_scheme.pdf
+.. image:: ./assets/cell_scheme.png
     :alt: lifecycle
     :align: center
+
 
 Reproducing results from paper
 ------------------------------
